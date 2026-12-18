@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie Watchlist</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Movie Watchlist</h1>
+  <form id="form">
+    <label>Title <input name="title"></label>
+    <label>Director <input name="director"></label>
+    <label>Genre <select name="genre" id="genre"></select></label>
+    <label>Year <input name="year" type="number"></label>
+    <label>Rating (0–10) <input name="rating" type="number" step="0.1"></label>
+    <label class="check"><input name="watched" type="checkbox"> Watched</label>
+    <button>Add movie</button>
+    <p id="error" role="alert"></p>
+  </form>
+  <label class="filter">Show genre <select id="filter"><option value="">All</option></select></label>
+  <ul id="list"></ul>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1.5rem; background: #f3f5fa; color: #1c2340; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .75rem; align-items: end; margin-bottom: 2rem; }
+label { display: grid; gap: .25rem; }
+.check { display: flex; align-items: center; }
+.filter { max-width: 12rem; }
+input, select, button { font: inherit; padding: .5rem; }
+button { background: #33418f; color: white; border: 0; border-radius: 4px; cursor: pointer; }
+#error { color: #b3261e; grid-column: 1 / -1; margin: 0; }
+ul { list-style: none; padding: 0; }
+li { background: white; border-left: 6px solid #e0a100; padding: .5rem 1rem; margin-bottom: .5rem; }
+li.watched { border-color: #2e7d55; }
+h2 { font-size: 1.1rem; margin: 0; }
+p { margin: .25rem 0; }

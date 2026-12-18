@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "genre": "sci-fi",
+    "year": 2010,
+    "rating": 8.8,
+    "watched": true,
+    "addedDate": "2026-11-10"
+  },
+  {
+    "id": "2",
+    "title": "Spirited Away",
+    "director": "Hayao Miyazaki",
+    "genre": "animation",
+    "year": 2001,
+    "rating": 8.6,
+    "watched": true,
+    "addedDate": "2026-11-11"
+  },
+  {
+    "id": "3",
+    "title": "Parasite",
+    "director": "Bong Joon Ho",
+    "genre": "thriller",
+    "year": 2019,
+    "rating": 8.5,
+    "watched": false,
+    "addedDate": "2026-11-12"
+  },
+  {
+    "id": "4",
+    "title": "The Grand Budapest Hotel",
+    "director": "Wes Anderson",
+    "genre": "comedy",
+    "year": 2014,
+    "rating": 8.1,
+    "watched": true,
+    "addedDate": "2026-11-13"
+  },
+  {
+    "id": "5",
+    "title": "Mad Max: Fury Road",
+    "director": "George Miller",
+    "genre": "action",
+    "year": 2015,
+    "rating": 8.1,
+    "watched": false,
+    "addedDate": "2026-11-14"
+  },
+  {
+    "id": "6",
+    "title": "Get Out",
+    "director": "Jordan Peele",
+    "genre": "horror",
+    "year": 2017,
+    "rating": 7.8,
+    "watched": false,
+    "addedDate": "2026-11-15"
+  },
+  {
+    "id": "7",
+    "title": "The Shawshank Redemption",
+    "director": "Frank Darabont",
+    "genre": "drama",
+    "year": 1994,
+    "rating": 9.3,
+    "watched": true,
+    "addedDate": "2026-11-16"
+  },
+  {
+    "id": "8",
+    "title": "Dune: Part Two",
+    "director": "Denis Villeneuve",
+    "genre": "sci-fi",
+    "year": 2024,
+    "rating": 8.5,
+    "watched": false,
+    "addedDate": "2026-11-17"
+  },
+  {
+    "id": "9",
+    "title": "Pan's Labyrinth",
+    "director": "Guillermo del Toro",
+    "genre": "fantasy",
+    "year": 2006,
+    "rating": 8.2,
+    "watched": false,
+    "addedDate": "2026-11-18"
+  }
+]
